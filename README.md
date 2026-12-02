@@ -1580,6 +1580,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 ---
 
 
+### [DeFi Raptor](https://defiraptor.app/en/polymarket)
+
+> DeFi Raptor logs every $1,000+ Polymarket order every 3 minutes and scores ~32,000 wallets on settled win rate minus average entry price, separating calibrated smart money from 96¢ bond clippers, with forensic market X-rays, timestamped consensus signals, and a [hosted MCP & JSON API](https://github.com/B44lR4/polymarket-smart-money-mcp).
+
+---
+
 ## 🤝 Contributing
 Contributions are welcome! If you'd like to add new amazing tools or update existing information, please submit a Pull Request on GitHub or contact me directly on Telegram at [@SolanaLevelUp](https://t.me/SolanaLevelUp).
 
