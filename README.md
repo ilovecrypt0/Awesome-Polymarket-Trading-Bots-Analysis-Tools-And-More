@@ -1581,7 +1581,39 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 
 ## 🤝 Contributing
-Contributions are welcome! If you'd like to add new amazing tools or update existing information, please submit a Pull Request on GitHub or contact me directly on Telegram at [@SolanaLevelUp](https://t.me/SolanaLevelUp).
+Contributions are welcome. To get a tool added, open a Pull Request that meets the rules below.
+
+### Before you open a Pull Request
+
+1. Star this repository. Pull Requests from accounts that have not starred it are not reviewed.
+2. Search this README for the tool's name and domain. Duplicates are not added.
+3. Check that the tool is live and is about Polymarket or prediction markets. Waitlists, dead links and unrelated projects are not added.
+
+### The entry
+
+- One tool per Pull Request.
+- Put it at the end of the category that fits best.
+- Use the same format as the other entries:
+
+```markdown
+### [Tool Name](https://example.com)
+
+> Tool Name is a one-sentence description that says what the tool does.
+
+---
+```
+
+- Keep the description to one factual sentence. No slogans and no promises of profit.
+- Link to the tool's own website or repository. No referral links, affiliate links or link shorteners.
+- Leave out the star rating and the ℹ️ link.
+
+### The Pull Request
+
+- Title: `Add Tool Name to Category`.
+- Change only `README.md`.
+- Say in the description what the tool does and whether you are part of its team.
+
+A Pull Request that misses one of these rules may be closed. You can also contact me on Telegram at [@SolanaLevelUp](https://t.me/SolanaLevelUp).
 
 ## 📝 License
 [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
