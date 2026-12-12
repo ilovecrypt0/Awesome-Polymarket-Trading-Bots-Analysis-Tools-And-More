@@ -1580,6 +1580,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 ---
 
 
+### [Fera Terra](https://feraterra.app)
+
+> Fera Terra audits Polymarket wallets and @usernames for maker adverse selection and simulates net copy-trading PnL across live L2 order-book depth and follower latency.
+
+---
+
 ## 🤝 Contributing
 Contributions are welcome. To get a tool added, open a Pull Request that meets the rules below.
 
