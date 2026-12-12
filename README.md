@@ -1579,6 +1579,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 ---
 
+### [PrognosX](https://prognosx.com)
+
+> PrognosX is a sports data terminal for Polymarket that shows large pre-match positions for each match, line moves and the betting history of the wallets behind them, with a free tier and a paid Pro plan.
+
+---
+
 
 ## 🤝 Contributing
 Contributions are welcome. To get a tool added, open a Pull Request that meets the rules below.
