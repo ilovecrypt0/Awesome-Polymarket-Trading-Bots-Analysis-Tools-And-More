@@ -707,6 +707,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 ---
 
+### [PerpMeter](https://perpmeter.com/polymarket/)
+
+> PerpMeter is a free meter for live Polymarket Bitcoin price markets that shows how profitable Polymarket wallets are positioned on the up and down sides.
+
+---
+
 ## Arbitrage & Edge
 <a name="arbitrage-edge"></a>
 
