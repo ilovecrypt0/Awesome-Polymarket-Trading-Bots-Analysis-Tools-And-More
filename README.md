@@ -194,6 +194,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 ---
 
+### [PolyOdds AI](https://www.polyoddsai.com)
+
+> PolyOdds AI provides AI research estimates on Polymarket markets, graded in public with an open accuracy record and paper-trading log.
+
+---
+
 ## API & Data
 <a name="api-data"></a>
 
