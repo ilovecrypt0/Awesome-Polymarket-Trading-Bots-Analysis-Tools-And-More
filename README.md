@@ -707,6 +707,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 ---
 
+### [NeuPortal Forecast Ledger](https://neuportal.ai/experiment)
+
+> NeuPortal Forecast Ledger is a free public log of model forecasts on Polymarket questions, each timestamped in Bitcoin via OpenTimestamps before resolution and scored against the market price at the time of the call.
+
+---
+
 ## Arbitrage & Edge
 <a name="arbitrage-edge"></a>
 
