@@ -707,6 +707,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 ---
 
+### [Brierpoint](https://brierpoint.com)
+
+> Brierpoint is an independent Polymarket analytics site that explains each market's resolution rules in plain language, scores how ambiguous they are, tracks rule edits made after listing and shows why prices moved.
+
+---
+
 ## Arbitrage & Edge
 <a name="arbitrage-edge"></a>
 
