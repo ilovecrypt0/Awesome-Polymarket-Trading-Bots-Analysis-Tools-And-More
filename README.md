@@ -736,6 +736,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 ---
 
+### [Dissonance.fi](https://dissonance.fi)
+
+> Dissonance.fi matches the same event across Polymarket, Kalshi and other prediction markets and flags where their prices disagree after fees and order-book depth, with a free Telegram feed for alerts.
+
+---
+
 ## DeFi & On-Chain
 <a name="defi-on-chain"></a>
 
