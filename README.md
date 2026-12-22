@@ -1567,6 +1567,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 *Track whale wallets and big money moves on Polymarket. See where the smart money is going, copy successful traders, and follow wallet activity to gain an edge in prediction markets.*
 
+### [THEY KNOW](https://t.me/polyinsider_radar_bot)
+
+> On-chain Polymarket fresh insider wallet detector using Polygon Gnosis Safe `nonce()` verification, multi-wallet Cluster Sweep alerts, and instant whale tracking. Public 60m feed: [@theyknow_feed](https://t.me/theyknow_feed).
+
+---
+
 ### [Whale Tracker Livid](https://whale-tracker-livid.vercel.app/) | ★★★★☆ **4.2/5** (98 ratings) [ℹ️](https://polyzone.app/whale-tracker-livid/)
 
 > Whale Tracker Livid is a data application that tracks transaction movements in large volume cryptocurrency wallets for traders.
