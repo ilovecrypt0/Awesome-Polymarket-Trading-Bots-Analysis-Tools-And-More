@@ -707,6 +707,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 ---
 
+### [Prediction Terminal](https://predictionterminal.xyz)
+
+> Prediction Terminal is an analytics platform to check trader expertise with Smart Scores, spot signals with Smart Tags, follow smart money, compare odds, track traders, set alerts, and analyze positions, P&L, combos and order books on Polymarket, Kalshi, Hyperliquid and others.
+
+---
+
 ## Arbitrage & Edge
 <a name="arbitrage-edge"></a>
 
