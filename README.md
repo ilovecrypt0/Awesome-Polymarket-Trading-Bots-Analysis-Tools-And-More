@@ -1580,6 +1580,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 ---
 
 
+### [PolyEdge Audit](https://github.com/tibo-official/polyedge-audit)
+
+> PolyEdge Audit is an open-source MIT-licensed Python CLI that audits Polymarket wallets for share-flow conservation, directional copy-trading eligibility, live order book slippage, and dynamic taker fees.
+
+---
+
 ## 🤝 Contributing
 Contributions are welcome. To get a tool added, open a Pull Request that meets the rules below.
 
