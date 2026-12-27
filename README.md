@@ -192,6 +192,11 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 > Polysights is a data platform for Polymarket traders that tracks wallet activity and large transactions with an insider finder and real-time trade dashboard.
 
+
+### [PolyGap by 999 Solutions](https://polygap.999solutions.fr/)
+
+> PolyGap by 999 Solutions is a desktop app that compares Polymarket odds with probability estimates made by two AI analysts, the second without seeing the odds, and does not place bets or connect to a Polymarket account.
+
 ---
 
 ## API & Data
