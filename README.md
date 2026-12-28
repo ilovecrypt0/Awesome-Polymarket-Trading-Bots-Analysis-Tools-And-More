@@ -707,7 +707,9 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 ---
 
-## Arbitrage & Edge
+## Arbitrage
+
+- [ArbEdge](https://getarbedge.com) - Cross-venue prediction-market scanner, exact parabolic fee calculator, SHA-256 settlement-rule guard, and open-source MCP server (`arbedge-mcp`) across Kalshi, Polymarket US, Novig, Crypto.com CDNA, and Global Polymarket. & Edge
 <a name="arbitrage-edge"></a>
 
 *Find and exploit arbitrage opportunities across Polymarket, Kalshi, and other prediction markets. Tools that scan for mispriced odds and help you lock in guaranteed profit.*
