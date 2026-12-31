@@ -247,6 +247,12 @@ A curated list of awesome Polymarket trading tools, bots, and analytics platform
 
 ---
 
+### [prediction-market-quant](https://github.com/StaRKCrypto/prediction-market-quant)
+
+> prediction-market-quant is a zero-dependency JavaScript and Python library and CLI for prediction market math, including Kelly sizing, margin removal, arbitrage and Dutch-book checks, EV and calibration, with a read-only Polymarket scanner.
+
+---
+
 ## Alerts & Notifications
 <a name="alerts-notifications"></a>
 
